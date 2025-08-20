@@ -22,7 +22,7 @@ src/
 │
 ├── redux/
 │ ├── counterSlice.js # Redux slice (reducers + actions)
-│ └── store.js # Redux store configuration
+│ └── counterStore.js # Redux store configuration
 │
 ├── App.jsx # Main App component
 ├── main.jsx # Entry point with Provider
